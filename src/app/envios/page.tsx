@@ -19,7 +19,7 @@ export default function EnviosPage() {
 
       <h2 className="font-heading text-xl font-bold text-fikir-brown mt-8">Gastos de envío</h2>
       <p>
-        Envío gratis en pedidos superiores a 50€. Por debajo, el coste se calcula según destino
+        Envío gratis en pedidos de 40€ o más. Por debajo, el coste se calcula según destino
         y se muestra en el checkout antes de confirmar.
       </p>
 

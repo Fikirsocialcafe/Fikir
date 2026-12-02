@@ -88,7 +88,7 @@ export default async function TiendaPage() {
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-4">
               {[
-                "Envío 3-5 días · Gratis >50€",
+                "Envío 3-5 días · Gratis desde 40€",
                 "100% del beneficio neto reinvertido",
                 "Café tostado en pequeños lotes",
                 "Desde SCA 80+",

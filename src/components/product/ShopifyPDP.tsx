@@ -189,7 +189,7 @@ export default function ShopifyPDP({ product }: ShopifyPDPProps) {
               <div className="mt-6 flex flex-col gap-2 p-4 rounded-xl bg-fikir-cream-dark/70">
                 {[
                   { icon: Award, text: "Café de especialidad" },
-                  { icon: Truck, text: "Envío en 3-5 días · Gratis a partir de 50€" },
+                  { icon: Truck, text: "Envío en 3-5 días · Gratis a partir de 40€" },
                   { icon: Heart, text: "100% del beneficio reinvertido en origen" },
                 ].map((item) => (
                   <div key={item.text} className="flex items-center gap-2.5">

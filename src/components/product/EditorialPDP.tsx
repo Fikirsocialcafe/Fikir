@@ -200,7 +200,7 @@ export default function EditorialPDP({ product, shopifyAvailable, shopifyPrice }
                 {unitPrice.toFixed(2).replace(".", ",")}&euro;
               </p>
               <p className="mt-1 font-body text-xs text-fikir-brown-light/70">
-                IVA incluido · Envío gratis a partir de 50€
+                IVA incluido · Envío gratis a partir de 40€
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
@@ -275,7 +275,7 @@ export default function EditorialPDP({ product, shopifyAvailable, shopifyPrice }
               <div className="mt-6 flex flex-col gap-2 p-4 rounded-xl bg-fikir-cream-dark/70">
                 {[
                   { icon: Award, text: "Café de especialidad (SCA " + product.scaScore + ")" },
-                  { icon: Truck, text: "Envío en 3-5 días · Gratis a partir de 50€" },
+                  { icon: Truck, text: "Envío en 3-5 días · Gratis a partir de 40€" },
                   { icon: Heart, text: "100% del beneficio neto reinvertido" },
                   { icon: Leaf, text: "Packaging compostable" },
                 ].map((item) => (
